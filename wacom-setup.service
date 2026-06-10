@@ -1,0 +1,11 @@
+[Unit]
+Description=Watch for Wacom Intuos BT M and apply config on connect
+
+[Service]
+Type=simple
+ExecStart=__WATCH_PATH__
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
